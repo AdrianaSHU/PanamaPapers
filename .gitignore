@@ -1,0 +1,12 @@
+# Keep the large source datasets out of version control.
+data/raw/*.csv
+data/raw/**/*.csv
+data/raw/*.csv.gz
+
+# Python virtual environment
+.venv/
+
+# Generated profiling and cleaned datasets
+data/processed/*.db
+data/processed/*_scored.csv
+data/processed/cleaned_*.csv
